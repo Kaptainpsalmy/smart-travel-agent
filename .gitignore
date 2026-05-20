@@ -1,0 +1,16 @@
+.env
+__pycache__/
+*.pyc
+memory/
+vector_memory/
+monitors/
+uploaded_docs/
+.streamlit/.env
+data/
+__pycache__/
+*.pyc
+memory/
+vector_memory/
+monitors/
+uploaded_docs/
+.streamlit/
